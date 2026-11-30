@@ -310,3 +310,29 @@ The 1.4 x 1.4 mm centre pad is worth noting: the NSG2065Q exposed pad is 2.6 to
 2.8 mm square, so the land is about a quarter of its area. That undersizing
 applies equally to every part in this table, which makes vendor differences in
 exposed pad size irrelevant to the choice.
+
+## 22 uF MLCC, 0402
+
+Used on OpenESC-30x30, OpenESC-20x20 and OpenFC-Lite (`C_0402_1005Metric`).
+
+Fitted: **CL05A226MQ5QUNC**, C105226 (both ESCs, OpenFC-Lite). Also fitted on
+OpenFC-Lite and OpenFC-Lite-Mini: **GRM155R60J226ME11D** (Murata), C415703.
+
+C415703 is the one-line swap for every 22 uF 0402 position on the ESCs: same
+land, same 6.3 V X5R class. DC-bias derating is severe on any 22 uF 6.3 V X5R
+in 0402, but it is the same as on the incumbent, so nothing changes
+electrically. Buy the FC and ESC quantities as one line to reach the 5000+
+price break, and size the order against LCSC's Available Order Qty, not the In
+Stock figure (65,490 against 226,305 on 2026-08-06).
+
+## Buck inductor, 1.6 x 0.8 mm
+
+Used on OpenESC-30x30 (U14) and OpenESC-20x20 (U5).
+
+Fitted: **FTC160808S4R7MBCA**, C46594347, 4.7 uH, 0.80 mm tall.
+
+The footprint is `IND-SMD_L1.6-W0.8_FTC160865SR47MBCA`, drawn from the
+0.47 uH FTC160865SR47MBCA, which is 0.65 mm tall. The land is the same 1.6 x
+0.8 mm body; the fitted part is 0.15 mm taller than the footprint's name
+suggests. Check the ESC stack clearance against 0.80 mm, not 0.65 mm.
+No second source at 4.7 uH in this body size has been verified.
