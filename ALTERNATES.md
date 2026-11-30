@@ -279,7 +279,7 @@ non-inverted.
 | NSG2065Q (fitted) | C41414478 | verified | yes | 4876 | 0.239 |
 | 6288Q-MNS | C49424413 | verified | yes | 9295 | 0.178 @5k |
 | HL6288Q | C50331902 | verified | yes | 6020 | 0.182 @500 |
-| SD6288Q | see note | verified | yes | n/a | n/a |
+| SD6288Q | C44606223 | verified | yes | 198 | n/a |
 | JSM6288Q | C52196409 | verified | not confirmed | 2513 | 0.278 |
 | FD6288Q | C328453 | verified | yes | 66 | n/a |
 | NSG20652Q | C41414479 | screened | screened | 1367 | 0.310 |
@@ -292,11 +292,10 @@ non-inverted.
 `OpenESC-20x20/hardware/datasheets/`. FD6288Q is the original that the family
 clones and is nearly out of stock; the clones are the supply.
 
-SD6288Q has a verified pinout and integrated BSD but no LCSC listing under that
-number. What LCSC stocks is **SD6287Q**, C44606225, 7458 pieces. In this family
-the 6287 suffix marks the variant without the bootstrap diode, exactly as
-FD6287 does against FD6288. Confirm before ordering; the datasheet on disk is
-for the 6288.
+SD6288Q has a verified pinout and integrated BSD. LCSC lists it as
+**C44606223** (JSMSEMI, QFN-24, 198 pieces on 2026-11-30). Do not confuse it
+with **SD6287Q**, C44606225: in this family the 6287 suffix marks the variant
+without the bootstrap diode, exactly as FD6287 does against FD6288.
 
 Same package, will not work:
 
