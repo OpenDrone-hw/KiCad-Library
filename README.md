@@ -123,6 +123,8 @@ Third-party PDFs retain their publishers' copyrights and notices.
 
 ## Revisions
 
+- **2026-12-12**: PCM package 1.2.0. Package identifier and license pass
+  KiCad's package schema, so the repository can be added again (#25).
 - **2026-09-01**: exact component PDFs moved into the shared catalogue, linked
   through `OPENDRONE_LIB`, hash-checked by a manifest and included in PCM builds.
   The alpha-board audit then promoted every remaining datasheet-bearing part:
