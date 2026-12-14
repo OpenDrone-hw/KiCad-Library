@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -6.5 0)
 		(layer "F.SilkS")
-		(uuid "8646b116-14ad-431c-b99e-4ba69bb7a2dd")
+		(uuid "9fce7fa1-8195-4554-b9b4-80abe33abcea")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "TQFN-36_L6.0-W5.0-P0.50-BL-EP-1"
 		(at 0 6.5 0)
 		(layer "F.Fab")
-		(uuid "6a855bc2-9b20-4483-8d76-a157d62b2651")
+		(uuid "7c0b49b1-4b88-4c3d-ac9e-dfe6498364d7")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3e65bede-31f3-4372-b42c-3ec25b662a66")
+		(uuid "b012be5a-0d6e-4101-b928-980471380cf8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "fcbd672c-df5c-4da5-a9a3-01bd4c0aec71")
+		(uuid "f41bac5d-1527-4d3d-8e70-1f62cf452c63")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -223,6 +223,66 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(pad "" smd roundrect
+		(at -1.535992 -0.944104)
+		(size 1.2 1.41)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "0ddeb2d4-8c7a-4b28-84b3-e07e2ae83fd5")
+	)
+	(pad "" smd roundrect
+		(at -1.535992 0.944104)
+		(size 1.2 1.41)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "5a211b0e-5cfe-44a4-b461-98c219b39e36")
+	)
+	(pad "" smd roundrect
+		(at 0 -0.944104)
+		(size 1.2 1.41)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "adfc7581-27fe-4d0a-bb45-e1e4bb72a2d4")
+	)
+	(pad "" smd roundrect
+		(at 0 0.944104)
+		(size 1.2 1.41)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "f8f249cb-fdfc-4b82-b7cb-e8e01d741186")
+	)
+	(pad "" smd roundrect
+		(at 1.535992 -0.944104)
+		(size 1.2 1.41)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "4a4fb447-8031-49b9-a36f-96975d067ccb")
+	)
+	(pad "" smd roundrect
+		(at 1.535992 0.944104)
+		(size 1.2 1.41)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "1b0e2927-9206-450b-9b7f-137edbb9770f")
 	)
 	(pad "1" smd rect
 		(at -2.25 2.5 180)
@@ -443,7 +503,7 @@
 	(pad "37" smd rect
 		(at 0 0 90)
 		(size 3.5 4.5)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(uuid "5196264f-934b-46a6-a09c-9fd3dc90a68f")
 	)
 	(embedded_fonts no)
