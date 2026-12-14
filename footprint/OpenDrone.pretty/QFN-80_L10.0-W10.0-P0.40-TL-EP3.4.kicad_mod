@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -8.91 0)
 		(layer "F.SilkS")
-		(uuid "307f62ec-9f80-43f6-ba40-a9930b6ecf7d")
+		(uuid "08435488-dd9f-47ff-97cf-4762ca28d3c9")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "QFN-80_L10.0-W10.0-P0.40-TL-EP3.4"
 		(at 0 8.91 0)
 		(layer "F.Fab")
-		(uuid "b4eaaf47-fe3b-4097-b222-a71b17f47d4c")
+		(uuid "2e2f1d3b-76e6-4bf4-99e7-a148760dc18b")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "980cd366-9ec5-4f34-921b-af564e719580")
+		(uuid "e0c92b8a-493b-424e-8726-714ee9b943e9")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "54e27285-79ed-4072-acf8-fe38bd5326eb")
+		(uuid "7dfcfc8d-958d-488c-911d-6a32c1e0c960")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -185,6 +185,46 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(pad "" smd roundrect
+		(at -0.914416 -0.914416)
+		(size 1.37 1.37)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "8b7392a9-38ed-4fbf-b866-70363c54ccc9")
+	)
+	(pad "" smd roundrect
+		(at -0.914416 0.914416)
+		(size 1.37 1.37)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "826075c4-6c56-4477-a885-b3e2ec0dc511")
+	)
+	(pad "" smd roundrect
+		(at 0.914416 -0.914416)
+		(size 1.37 1.37)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "0e2509ce-3e75-48a9-92bd-96acc201e467")
+	)
+	(pad "" smd roundrect
+		(at 0.914416 0.914416)
+		(size 1.37 1.37)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "e9a13664-75f1-47c1-b26c-10187aa1380e")
 	)
 	(pad "1" smd roundrect
 		(at -4.91 -3.8)
@@ -749,7 +789,7 @@
 	(pad "81" smd roundrect
 		(at 0 0)
 		(size 3.4 3.4)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.2)
 		(uuid "da4fdb9c-eb4c-4a64-b986-92c68dc456a8")
 	)

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -6.499 0)
 		(layer "F.SilkS")
-		(uuid "9816ca45-ef03-455a-81f3-b96b4d8928e0")
+		(uuid "b5b44810-89fa-4772-8ed6-89abed7d20ee")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "QFN-40_L5.0-W5.0-P0.40-TL-EP3.7"
 		(at 0 6.499 0)
 		(layer "F.Fab")
-		(uuid "d85d1fb8-b5b4-4aca-89cd-322a4b9597e0")
+		(uuid "d3a0b264-3964-4359-9b8c-4c8e571453f4")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "046b2916-b3e4-43bc-bf43-eaa57644c24e")
+		(uuid "c7af1e00-cab0-4efe-8bbd-7b2a23dc3fe6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5db74c1c-81bc-4d01-bc2c-07a7e2a1fe6c")
+		(uuid "3db73297-af22-4972-8e8c-a068ec670d53")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -224,10 +224,50 @@
 			)
 		)
 	)
+	(pad "" smd roundrect
+		(at -1.003482 -1.003482)
+		(size 1.49 1.49)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "2ebb0d89-0910-4bcc-b8db-864c4a8a8e0e")
+	)
+	(pad "" smd roundrect
+		(at -1.003482 1.003482)
+		(size 1.49 1.49)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "6c51381e-9f90-419c-b516-f532e0de66e4")
+	)
+	(pad "" smd roundrect
+		(at 1.003482 -1.003482)
+		(size 1.49 1.49)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "bd40efbc-c38e-4e7a-907f-e612e502aca7")
+	)
+	(pad "" smd roundrect
+		(at 1.003482 1.003482)
+		(size 1.49 1.49)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "6960a2a3-d28f-494f-88f0-97a819cddaeb")
+	)
 	(pad "0" smd rect
 		(at 0 0)
 		(size 3.7 3.7)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(uuid "89a53151-4e1e-4baa-bf54-36c94a8d0e46")
 	)
 	(pad "1" smd oval

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -7 0)
 		(layer "F.SilkS")
-		(uuid "ec270202-a22f-4f94-bb05-f1715fb24c33")
+		(uuid "d90783e7-0908-427b-928b-f8caa857c52c")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "ESSOP-10_L4.9-W3.9-P1.0-LS6.0-TL-EP"
 		(at 0 7 0)
 		(layer "F.Fab")
-		(uuid "19959557-e1e9-44e4-98c0-7219ef883661")
+		(uuid "d4fea9db-21eb-4bdd-8a4e-d24a5dc9acab")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "596c01b2-36c0-4a54-9ed8-0113bec50446")
+		(uuid "2ce04802-2bf6-4069-b74f-840993c4a645")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2cba1976-3fcd-427c-93ec-7374f9b73729")
+		(uuid "45c03b7b-51fb-49d9-9e9a-088c0c54b8a7")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -246,6 +246,46 @@
 			)
 		)
 	)
+	(pad "" smd roundrect
+		(at -0.884727 -0.523462)
+		(size 1.33 0.84)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "c4952808-0a76-4b2b-bd4b-d41acb832cf2")
+	)
+	(pad "" smd roundrect
+		(at -0.884727 0.523462)
+		(size 1.33 0.84)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "7c34beab-ee2d-4ee9-b79d-363c8a16b677")
+	)
+	(pad "" smd roundrect
+		(at 0.884727 -0.523462)
+		(size 1.33 0.84)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "4fc82304-118e-46ac-bd41-b7c1e80a4b34")
+	)
+	(pad "" smd roundrect
+		(at 0.884727 0.523462)
+		(size 1.33 0.84)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(solder_paste_margin 0)
+		(solder_paste_margin_ratio 0)
+		(thermal_bridge_angle 45)
+		(uuid "6c5f308e-ff54-4e4f-ac6b-0901e9c3a18e")
+	)
 	(pad "1" smd rect
 		(at -2 3 90)
 		(size 1.5 0.6)
@@ -309,7 +349,7 @@
 	(pad "11" smd rect
 		(at 0 0 180)
 		(size 3.3 2.1)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(uuid "b779d21f-10e1-424f-bf5c-cbdc74266b38")
 	)
 	(embedded_fonts no)
