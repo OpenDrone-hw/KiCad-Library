@@ -1,0 +1,28 @@
+# Library checks on every pull request and on main: datasheet manifest and the
+# footprint lint. Public repository, so it runs on GitHub-hosted runners like the
+# other public OpenDrone-hw repositories (brand, hardware-template).
+name: Library checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Datasheets
+        run: python tools/check-datasheets.py
+      - name: Footprints
+        run: |
+          python -m pip install --quiet sexpdata==1.0.2
+          python tools/check-footprints.py

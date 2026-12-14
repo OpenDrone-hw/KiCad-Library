@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -5.45 0)
 		(layer "F.SilkS")
-		(uuid "c6f0c66d-d715-4b7f-bc69-ce34a2534385")
+		(uuid "94765bec-4e9d-41f0-98a0-f87a3384b626")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "QFN-16_L3.0-W3.0-P0.50-BL-EP1.7"
 		(at 0 5.45 0)
 		(layer "F.Fab")
-		(uuid "8139cd01-2ced-4520-b369-e6ef3ad2238e")
+		(uuid "691752fa-fd83-48e6-aaf0-f91d648aeb1d")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "cdf321f1-400f-495c-a515-b028dfb32a50")
+		(uuid "368e0869-75af-4cf7-9f2b-01dad232846d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a03277e8-bf82-45af-87e7-1c623bf58ce4")
+		(uuid "a9f2ad60-abb0-49c3-ba02-5cebb073a9b1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -486,7 +486,7 @@
 		(uuid "2f24a9b2-69b3-4688-9e20-6e2c5dcdebf5")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm.step"
+	(model "${OPENDRONE_LIB}/3dmodel/QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

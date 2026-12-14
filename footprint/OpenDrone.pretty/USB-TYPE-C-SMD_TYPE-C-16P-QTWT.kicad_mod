@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -6.31 0)
 		(layer "F.SilkS")
-		(uuid "992e0de8-985c-45d7-8917-8f856d976f60")
+		(uuid "70a35f77-5b1e-4044-90b2-c42dcdcb48c4")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "USB-TYPE-C-SMD_TYPE-C-16P-QTWT"
 		(at 0 6.31 0)
 		(layer "F.Fab")
-		(uuid "fb99c54b-a4a1-43fe-a83c-6a810add6e64")
+		(uuid "e55f0a49-02f6-4e7e-87db-3f66c275958d")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4e751813-3b8c-42cc-98f4-e47e0e8affec")
+		(uuid "d798db19-bed6-4edb-8b1d-c7a87cd3d713")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "44a04aee-44e8-445c-8910-52171dc9d6e1")
+		(uuid "3ba76a1e-f094-42d7-abf9-9a6dac70f757")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -153,6 +153,17 @@
 		(layer "Cmts.User")
 		(uuid "bda86d64-e370-4ac5-98c6-88601f5aac7a")
 	)
+	(fp_rect
+		(start -6.2 -3.36)
+		(end 6.3 5.68)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "db112271-9c34-4ddc-b2d0-497d39444616")
+	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
@@ -179,6 +190,34 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "81e15620-f961-47be-a519-f1e2e5ffbd3e")
+	)
+	(pad "0" smd roundrect
+		(at -5 -1.89)
+		(size 1.4 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "e3a79a31-3f11-4e15-bf99-420b5b344801")
+	)
+	(pad "0" smd roundrect
+		(at -5 2.31)
+		(size 1.4 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "2966b3d2-3843-4793-9728-a92e88cf5b27")
+	)
+	(pad "0" smd roundrect
+		(at 5.1 -1.89)
+		(size 1.4 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "8c9015c6-b237-42d3-839a-8a6399a60095")
+	)
+	(pad "0" smd roundrect
+		(at 5.1 2.31)
+		(size 1.4 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "47dc88c9-5e33-47ca-9531-51bfdf0b60c4")
 	)
 	(pad "A1" smd roundrect
 		(at -3.2 -2.31)
@@ -263,34 +302,6 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "3bf02390-9052-42ec-817f-cc819a1f592d")
-	)
-	(pad "SH" smd roundrect
-		(at -5 -1.89)
-		(size 1.4 1.2)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.2)
-		(uuid "e3a79a31-3f11-4e15-bf99-420b5b344801")
-	)
-	(pad "SH" smd roundrect
-		(at -5 2.31)
-		(size 1.4 1.5)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.2)
-		(uuid "2966b3d2-3843-4793-9728-a92e88cf5b27")
-	)
-	(pad "SH" smd roundrect
-		(at 5.1 -1.89)
-		(size 1.4 1.2)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.2)
-		(uuid "8c9015c6-b237-42d3-839a-8a6399a60095")
-	)
-	(pad "SH" smd roundrect
-		(at 5.1 2.31)
-		(size 1.4 1.5)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.2)
-		(uuid "47dc88c9-5e33-47ca-9531-51bfdf0b60c4")
 	)
 	(embedded_fonts no)
 	(model "${OPENDRONE_LIB}/3dmodel/USB-TYPE-C-SMD_TYPE-C-16P-QTWT.wrl"

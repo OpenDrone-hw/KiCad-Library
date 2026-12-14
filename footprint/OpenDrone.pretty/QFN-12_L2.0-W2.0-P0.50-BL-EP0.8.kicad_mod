@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -4.93 0)
 		(layer "F.SilkS")
-		(uuid "f5cbe4b0-7b75-41db-8db6-21938fd0ef8f")
+		(uuid "e8f32862-d33b-4047-acc4-093f84792ca0")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "QFN-12_L2.0-W2.0-P0.50-BL-EP0.8"
 		(at 0 4.93 0)
 		(layer "F.Fab")
-		(uuid "cbd56ce4-1144-48f0-a676-dc9050342ff1")
+		(uuid "4eda686b-d90e-4dfe-8d46-fbf18e395bdd")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8bc005af-a686-4b4f-b367-b0667f82031f")
+		(uuid "4081ffc9-73f0-43aa-8f17-8e1dedba7d48")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d3c6184c-da41-4d75-99d1-e89f7a94e194")
+		(uuid "f96e4a5c-d50e-40bd-b9b5-d972aed2c391")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -150,6 +150,17 @@
 		(fill no)
 		(layer "Cmts.User")
 		(uuid "db3c3b1c-11e2-4806-82cf-49e0d3520412")
+	)
+	(fp_rect
+		(start -1.47 -1.47)
+		(end 1.47 1.47)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "f7716492-554d-4605-b38b-9066be090cc1")
 	)
 	(fp_circle
 		(center -1 1)

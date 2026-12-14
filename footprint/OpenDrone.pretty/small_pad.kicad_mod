@@ -7,7 +7,7 @@
 		(at 0 -0.5 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "4f5721d2-cdcb-4bf4-9fd0-3ba78164aece")
+		(uuid "54b48fb7-5484-4b19-b30b-b198d0e4f04c")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "997ce6c4-d5de-456d-91f4-46b20d4392a9")
+		(uuid "8084de1e-3981-4ae2-b84c-03b5669db4c1")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "22a21a02-9587-49eb-95ca-d87dc3a4da82")
+		(uuid "88a0aba2-48d6-4508-ac9f-f81451eef7ae")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "26808b9f-e51f-4ef9-8f18-9f9040a4b3ef")
+		(uuid "a3343d68-f116-4e26-b046-eddc357b3b62")
 		(effects
 			(font
 				(size 1 1)
@@ -55,6 +55,17 @@
 	)
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.35 -1.05)
+		(end 1.35 1.05)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0453c194-f0b3-48c2-822b-649b444e8b46")
+	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -4 0)
 		(layer "F.SilkS")
-		(uuid "408356ee-5060-4354-bfdb-1fe471541142")
+		(uuid "65c58b23-1fc8-4df4-96ef-01161353cffb")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "ANT-SMD_L3.2-W1.6"
 		(at 0 4 0)
 		(layer "F.Fab")
-		(uuid "4e826bc6-b0f3-43d1-bc83-e847cfca7d77")
+		(uuid "13cf9039-13c0-4c3a-a6b9-9d6bdf701bcd")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b6da7ecd-762e-469e-a682-b18c5e9c35b2")
+		(uuid "9174b4a5-c38d-484e-8d78-5eafb0d17173")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "fede9c98-352b-4a4e-92ef-1eb65ad93539")
+		(uuid "5a049efd-0cde-4a4e-a03b-aebda6780b5e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -135,7 +135,7 @@
 		(uuid "a4dd7424-a5d2-4c4a-b5c3-ad139ea77156")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/RF_Antenna.3dshapes/Johanson_2450AT18x100.step"
+	(model "${OPENDRONE_LIB}/3dmodel/Johanson_2450AT18x100.step"
 		(offset
 			(xyz 0 0 0)
 		)

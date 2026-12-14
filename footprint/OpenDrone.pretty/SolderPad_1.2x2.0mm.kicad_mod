@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 0 -1.7 0)
 		(layer "F.SilkS")
-		(uuid "86931d04-f58f-40e0-8821-e46d676f51fb")
+		(uuid "353198b3-a656-40c0-83ac-da9c8cfa8bc8")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -19,7 +19,7 @@
 	(property "Value" "SolderPad"
 		(at 0 1.7 0)
 		(layer "F.Fab")
-		(uuid "4cfe5795-4f52-42a7-9260-964d5b7a313e")
+		(uuid "d9fb08f2-ac6f-4122-85d5-6b5d4a74f219")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4339f8ca-0aaf-4be4-a73f-7b22119da59c")
+		(uuid "39841843-3588-464a-8ff7-85a45ce4bed8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,14 +42,14 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e33c63a9-d798-4bb2-bcbf-ec5102be6840")
+		(uuid "20a2ef61-d5cb-4cad-8566-ad340747908a")
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 	)
-	(attr smd)
+	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
 		(start -1.1 -1.35)

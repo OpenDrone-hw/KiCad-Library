@@ -9,7 +9,7 @@
 		(at -0.006731 -2.669723 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "65b91b4a-6a24-4d7f-a44c-4826b1f8cf58")
+		(uuid "6721c581-ddb9-4e1c-b464-bb636a70391e")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 	(property "Value" "XRIM160808SR47MBCD"
 		(at -0.006731 2.651486 0)
 		(layer "F.Fab")
-		(uuid "57ad1ccd-3c1f-45c1-b20c-1f7cbb18abd1")
+		(uuid "2489809b-a7ba-4388-ba2d-e10903276d2d")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "30a9c17a-c2ea-4b20-84cf-d11525a478ec")
+		(uuid "54e9fbdf-6361-4658-824f-1438150c9a38")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -44,7 +44,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2319f3b2-8601-4770-a868-37bad84f1920")
+		(uuid "e421e363-7fd5-4965-b2c4-dc8b11903315")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -178,6 +178,17 @@
 		(layer "F.SilkS")
 		(uuid "b92d332b-939f-4620-8830-5a8de1aa47b6")
 	)
+	(fp_rect
+		(start -1.76 -1)
+		(end 1.74 0.98)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "df3c9b50-66ab-44f0-afb5-d61b976a8659")
+	)
 	(fp_text user "REF**"
 		(at -0.006731 4.651486 0)
 		(layer "F.Fab")
@@ -202,7 +213,7 @@
 		(uuid "c55379ad-2aac-43cb-aa41-d4f821797a1e")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FTC160808S.step"
+	(model "${OPENDRONE_LIB}/3dmodel/L_Changjiang_FTC160808S.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -7,7 +7,7 @@
 	(property "Reference" "REF**"
 		(at 0 -4 0)
 		(layer "F.SilkS")
-		(uuid "5d687510-c771-4d7d-926a-43846d6b381a")
+		(uuid "4a5c6234-038c-4a6f-926e-81d2029360a4")
 		(effects
 			(font
 				(size 1 1)
@@ -18,7 +18,7 @@
 	(property "Value" "SOD-123_L2.8-W1.8-LS3.7-RD"
 		(at 0 4 0)
 		(layer "F.Fab")
-		(uuid "d1d8cd35-2401-45d1-b877-ef3616e73afe")
+		(uuid "59535bcb-3dd4-48b5-898d-cc59d94b9026")
 		(effects
 			(font
 				(size 1 1)
@@ -30,7 +30,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "eafff779-536b-4bb9-8264-f1c85b1a8016")
+		(uuid "a45a2e28-81dc-46b6-b7a9-d0128334861e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "65246229-ea06-428d-a664-d9ba476ff285")
+		(uuid "bc8175d0-5073-453d-9606-060c6a3691b1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -276,7 +276,7 @@
 		(uuid "39e812b4-817d-4dd5-b41b-a944f41518c2")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+	(model "${OPENDRONE_LIB}/3dmodel/D_SOD-123.step"
 		(offset
 			(xyz 0 0 0)
 		)

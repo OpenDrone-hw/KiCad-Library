@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -4.65 0)
 		(layer "F.SilkS")
-		(uuid "c96d05fe-7426-4232-b354-5531f78beb22")
+		(uuid "f0679218-8734-407c-b433-54d9c712088d")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "WSON-6_L2.0-W2.0-P0.65-TL-EP"
 		(at 0 4.65 0)
 		(layer "F.Fab")
-		(uuid "a8eeece4-0833-47fa-9a3b-053387499b12")
+		(uuid "628df589-a06d-4fb2-aa93-42b00638ca20")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d052346e-1f6d-4f95-b2c8-88de2400a91e")
+		(uuid "4a0abbbb-a271-4f7d-9d62-82ccebf12795")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "08bfd3fa-0c18-4ff9-97c2-013b163892ed")
+		(uuid "21e69f0d-ca7e-49ac-a2f9-ba71c690c36f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -90,6 +90,17 @@
 		(fill no)
 		(layer "Cmts.User")
 		(uuid "e077c39f-bc17-4025-88af-c417420ed078")
+	)
+	(fp_rect
+		(start -1.59 -1.31)
+		(end 1.59 1.08)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "90e130c0-17e5-44a5-bef8-becd54f88877")
 	)
 	(fp_circle
 		(center -1 -1)
@@ -156,7 +167,7 @@
 		(uuid "e3d755f7-a670-4b9e-a18d-88181b518aaa")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm.step"
+	(model "${OPENDRONE_LIB}/3dmodel/WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

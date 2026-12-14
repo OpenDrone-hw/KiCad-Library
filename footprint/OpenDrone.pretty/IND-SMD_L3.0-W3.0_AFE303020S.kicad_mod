@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -4 0)
 		(layer "F.SilkS")
-		(uuid "89026426-48bc-4149-a4ca-0e43adbbbc49")
+		(uuid "5898ac7f-2891-40e1-807b-f87d8243fe19")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "IND-SMD_L3.0-W3.0_AFE303020S"
 		(at 0 4 0)
 		(layer "F.Fab")
-		(uuid "1b1e1dee-a1ee-4d6a-a0bb-8678356e664a")
+		(uuid "fb786810-e82f-4d5f-8797-959aa07c1733")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f43f7cd6-24ad-40d5-b837-65c70f3a7cc1")
+		(uuid "e56cd37a-3997-4f7e-aeea-28041ef32a7d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,14 +40,14 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d47f5d43-c52d-4274-b1ea-9a9954240b09")
+		(uuid "efd23582-0c44-406a-8d09-dd719fca6e01")
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 	)
-	(attr through_hole)
+	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -1.5 -1.7)
@@ -68,6 +68,17 @@
 		)
 		(layer "F.SilkS")
 		(uuid "855e0395-c304-4de5-acf2-53f124204203")
+	)
+	(fp_rect
+		(start -1.81 -1.75)
+		(end 1.8 1.81)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "5be4091b-c0f4-43cd-85c2-f81a77f98ce3")
 	)
 	(fp_circle
 		(center -1.5 1.5)
@@ -104,7 +115,7 @@
 		(uuid "fa3945f7-54b6-40a8-9c2f-c92df6a918b0")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FTC303020D.step"
+	(model "${OPENDRONE_LIB}/3dmodel/L_Changjiang_FTC303020D.step"
 		(offset
 			(xyz 0 0 0)
 		)

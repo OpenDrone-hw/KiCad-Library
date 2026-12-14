@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -5.94 0)
 		(layer "F.SilkS")
-		(uuid "b096bf06-95c3-46d3-a1e4-47836d4e45d4")
+		(uuid "bca14054-bf64-4055-a391-bc18e8d1d0cc")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "CONN-TH_SM08B-SRSS-TB-LF-SN"
 		(at 0 5.94 0)
 		(layer "F.Fab")
-		(uuid "ebad0e5f-94d8-45d0-83dc-a5192111bad6")
+		(uuid "cdbc5f5a-a473-4505-885a-b7a1dce12416")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e94e0f29-6955-4329-be94-9c275c8f7f81")
+		(uuid "99d7086a-e42d-4cf4-98fb-540d73bff8a7")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4ecc648a-1eed-48fc-8e9f-b8228ec16071")
+		(uuid "0b88cdc1-35ca-4285-b946-2cd629958702")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -49,7 +49,7 @@
 			)
 		)
 	)
-	(attr through_hole)
+	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -5.05 -1.675)
@@ -100,6 +100,17 @@
 		)
 		(layer "F.SilkS")
 		(uuid "7641cc7f-ee23-4975-903a-008008977fe3")
+	)
+	(fp_rect
+		(start -5.9 -3.22)
+		(end 5.9 3.34)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8b97f845-5ae3-4160-a6f6-40ab2efea5ee")
 	)
 	(fp_circle
 		(center -5 -1.6)
@@ -194,7 +205,7 @@
 		(uuid "ce124549-cca3-4f94-bd16-109c2f33d65e")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_SH_SM08B-SRSS-TB_1x08-1MP_P1.00mm_Horizontal.step"
+	(model "${OPENDRONE_LIB}/3dmodel/JST_SH_SM08B-SRSS-TB_1x08-1MP_P1.00mm_Horizontal.step"
 		(offset
 			(xyz 0 0 0)
 		)
