@@ -10,6 +10,9 @@ Fails on:
     castellated and mechanical pads do not count. Exceptions: ATTR_EXEMPT
   - a footprint with no F.CrtYd (or B.CrtYd) outline. Exceptions: COURTYARD_EXEMPT
   - a symbol Footprint field that is not OpenDrone:<existing footprint>
+  - (warning only) an exposed or drain pad of 2 x 2 mm or more that opens fully
+    to F.Paste: SMD copper pad, both sides >= 2 mm, in a footprint with 5 or
+    more copper pads. Windowpane it with paste-only pads (issue #40)
   - symbol pin numbers that differ from the footprint's numbered copper pads,
     unless the symbol is listed in PIN_PAD_EXEMPT with the reason
 
@@ -49,6 +52,11 @@ COURTYARD_EXEMPT = {
     "4in1ESC": "board outline (Edge.Cuts) footprint; a courtyard would overlap every part",
     "4in1ESC30x30": "board outline (Edge.Cuts) footprint; a courtyard would overlap every part",
     "AIO_outline": "board outline (Edge.Cuts) footprint; a courtyard would overlap every part",
+}
+
+# footprint -> reason a pad of 2 x 2 mm or more may print full paste
+PASTE_FULL_OK = {
+    "Receiver": "module land pads, not a thermal pad",
 }
 
 # pad properties KiCad leaves out of the likely attribute
@@ -94,8 +102,23 @@ def footprint_facts(path):
             layers = child(c, "layers")
             layers = [str(x) for x in layers[1:]] if layers else []
             prop = child(c, "property")
+            size = child(c, "size")
+            at = child(c, "at")
+            rot = float(at[3]) if at is not None and len(at) > 3 else 0.0
+            w, h = (float(size[1]), float(size[2])) if size is not None else (0.0, 0.0)
+            prims = child(c, "primitives")
+            if str(c[3]) == "custom" and prims is not None:
+                xs, ys = [], []
+                for node in walk(prims):
+                    if name(node) in ("xy", "start", "end"):
+                        xs.append(float(node[1]))
+                        ys.append(float(node[2]))
+                if xs:
+                    w, h = max(w, max(xs) - min(xs)), max(h, max(ys) - min(ys))
+            if round(rot) % 180 == 90:
+                w, h = h, w
             facts["pads"].append({"number": str(c[1]), "type": str(c[2]), "layers": layers,
-                                  "prop": str(prop[1]) if prop is not None else None})
+                                  "prop": str(prop[1]) if prop is not None else None, "w": w, "h": h})
         elif tag and tag.startswith("fp_"):
             layer = child(c, "layer")
             if layer is not None and str(layer[1]) in ("F.CrtYd", "B.CrtYd"):
@@ -107,7 +130,16 @@ def is_copper(pad):
     return any(l.endswith(".Cu") or l == "*.Cu" for l in pad["layers"])
 
 
-def check_footprints(errors):
+def paste_warnings(fp, f, warnings):
+    copper = [p for p in f["pads"] if is_copper(p)]
+    if len(copper) < 5 or fp in PASTE_FULL_OK:
+        return
+    for p in copper:
+        if p["type"] == "smd" and "F.Paste" in p["layers"] and min(p["w"], p["h"]) >= 2.0:
+            warnings.append(f"{fp}: pad {p['number']} {p['w']:.2f} x {p['h']:.2f} mm prints full paste")
+
+
+def check_footprints(errors, warnings):
     facts = {}
     for path in sorted(FOOTPRINTS.glob("*.kicad_mod")):
         fp = path.stem
@@ -130,6 +162,7 @@ def check_footprints(errors):
             errors.append(f"{fp}: attribute {kind or 'none'} but pads need {want}")
         if not f["courtyard"] and fp not in COURTYARD_EXEMPT:
             errors.append(f"{fp}: no F.CrtYd outline")
+        paste_warnings(fp, f, warnings)
     return facts
 
 
@@ -182,12 +215,15 @@ def check_symbols(errors, footprints):
 
 
 def main():
-    errors = []
-    footprints = check_footprints(errors)
-    for table, label in ((ATTR_EXEMPT, "ATTR_EXEMPT"), (COURTYARD_EXEMPT, "COURTYARD_EXEMPT")):
+    errors, warnings = [], []
+    footprints = check_footprints(errors, warnings)
+    for table, label in ((ATTR_EXEMPT, "ATTR_EXEMPT"), (COURTYARD_EXEMPT, "COURTYARD_EXEMPT"),
+                         (PASTE_FULL_OK, "PASTE_FULL_OK")):
         for fp in sorted(set(table) - set(footprints)):
             errors.append(f"{label} names missing footprint: {fp}")
     symbols = check_symbols(errors, footprints)
+    for w in warnings:
+        print(f"warning: {w}")
     if errors:
         print("footprint check failed:")
         for e in errors:
