@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -5.938 0)
 		(layer "F.SilkS")
-		(uuid "344fa9c2-516d-4ede-894b-c9916c200467")
+		(uuid "b7e030b4-acd7-4e10-a9b6-5990e065c6ca")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "CONN-SMD_4P-P1.00_SM04B-SRSS-TB-LF-SN"
 		(at 0 5.938 0)
 		(layer "F.Fab")
-		(uuid "a5558404-c3e8-4c5b-bfb4-4731a53c3c0d")
+		(uuid "20be7ffb-50c7-49cd-a4cf-ca63e3e0cfa4")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7558dcea-eb38-47b6-897b-76671bd53e77")
+		(uuid "cb83acc2-7868-4bff-a09b-69ccede559b2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7e930a56-72eb-42a1-8cb2-e7d88f11595a")
+		(uuid "37ce5e59-a7b6-48c9-b9c7-91eaf8417087")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -231,7 +231,7 @@
 		(uuid "3a3060d3-1d79-47d1-be28-38736b662217")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal.step"
+	(model "${OPENDRONE_LIB}/3dmodel/JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal.step"
 		(offset
 			(xyz 0 0 0)
 		)

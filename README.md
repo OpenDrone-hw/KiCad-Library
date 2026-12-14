@@ -11,13 +11,14 @@ parts that have not yet qualified in their local libraries.
 | Path | Contents |
 |---|---|
 | `symbol/OpenDrone.kicad_sym` | 54 symbols, one library, nickname `OpenDrone` |
-| `footprint/OpenDrone.pretty/` | 145 footprints |
-| `3dmodel/` | 246 model files (130 STEP, 116 WRL). Footprints reference the WRL set; the STEP set is the MCAD counterpart |
+| `footprint/OpenDrone.pretty/` | 146 footprints |
+| `3dmodel/` | 266 model files (150 STEP, 116 WRL). Footprints reference both formats (101 WRL, 37 STEP). Files under KiCad's own model names are copied unchanged from KiCad 10 (CC-BY-SA 4.0 with KiCad's design exception) |
 | `datasheet/` | Exact component PDFs, deduplicated by document and tracked by `manifest.json` |
 | `PARTS-USED.md` | Every LCSC part used on a manufactured board, and which boards use it |
 | `ALTERNATES.md` | Second sources for the FETs and gate drivers, grouped by land pattern and pinout |
 | `tools/build-parts-index.py` | Regenerates `PARTS-USED.md`; `--check` audits membership |
 | `tools/check-datasheets.py` | Verifies symbol coverage, paths, PDF signatures and SHA-256 hashes |
+| `tools/check-footprints.py` | Lints footprints and symbol footprint links: model paths and files, attribute against pads, courtyard, `OpenDrone:` references, symbol pins against footprint pads. Needs `sexpdata` |
 | `tools/build-pcm.py` | Builds the KiCad PCM package and repository metadata |
 | `pcm/` | The PCM repository files KiCad reads |
 
@@ -105,6 +106,7 @@ resistors and capacitors we use. Validate before opening a PR:
 kicad-cli sym export svg symbol/OpenDrone.kicad_sym -o /tmp/symcheck
 kicad-cli fp upgrade /tmp/fpcheck   # on a copy of footprint/OpenDrone.pretty
 python3 tools/check-datasheets.py
+python3 tools/check-footprints.py   # pip install sexpdata; exemptions are listed in the script with their reason
 
 # every OpenDrone: footprint ref in the symbol lib resolves to a committed .kicad_mod
 comm -23 <(grep -o '"OpenDrone:[^"]*"' symbol/OpenDrone.kicad_sym | tr -d '"' | sed 's/OpenDrone://' | sort -u) \

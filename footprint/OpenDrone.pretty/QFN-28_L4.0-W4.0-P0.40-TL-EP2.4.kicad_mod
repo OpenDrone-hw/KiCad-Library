@@ -9,7 +9,7 @@
 		(at -0.000025 -4.000025 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "11abf798-39e9-4825-afc0-0b670dcbb516")
+		(uuid "3d2953aa-93d6-4456-ab2a-acee60f1123f")
 		(effects
 			(font
 				(size 1 1)
@@ -21,7 +21,7 @@
 		(at -0.000025 4.000025 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "99353a41-44da-470b-a448-2a5dff5cfca1")
+		(uuid "4ba44b2d-1a14-4f50-9757-ea7763172c3c")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "19489183-82e7-4180-aaff-d1719249b7e2")
+		(uuid "331ad6c5-d48f-4c7c-bab4-8b0e754e33ab")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -45,7 +45,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "14381246-21db-4287-9916-37f3f8c915f1")
+		(uuid "27ddee69-3545-4b73-bb02-18bdbbf2b195")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -78,6 +78,17 @@
 		(fill no)
 		(layer "F.SilkS")
 		(uuid "a2a5fb7d-3478-499a-b8a3-463da410a78b")
+	)
+	(fp_rect
+		(start -2.42 -2.41)
+		(end 2.4 2.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2e7e8e64-8cfb-4315-94a5-e48fc93c38a4")
 	)
 	(pad "1" smd roundrect
 		(at -1.89 -1.199873 180)

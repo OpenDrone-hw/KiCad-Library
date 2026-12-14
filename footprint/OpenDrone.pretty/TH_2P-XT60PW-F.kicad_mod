@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -7 0)
 		(layer "F.SilkS")
-		(uuid "8ddb1217-3fed-4410-8713-85b450c68991")
+		(uuid "256e7f0f-90ae-4788-b4a3-238baeaab670")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "TH_2P-XT60PW-F"
 		(at 0 7 0)
 		(layer "F.Fab")
-		(uuid "bc8dbd09-3f3a-4ffa-8972-f03d0209acc3")
+		(uuid "3522f7db-61f4-4c93-98ff-bf834e932f27")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7f9624d9-d6ac-4e88-acdb-6ac73e2c72c4")
+		(uuid "039fc642-9c0c-4c91-9f3d-b6b52a04ec10")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "adeec2ad-9e87-46d9-92a7-a9ea780f1eaf")
+		(uuid "dcc88b67-a9d3-4f7c-8d81-86a6c3a2713d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -58,7 +58,7 @@
 			)
 		)
 	)
-	(attr smd)
+	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -7.75 -12.52)

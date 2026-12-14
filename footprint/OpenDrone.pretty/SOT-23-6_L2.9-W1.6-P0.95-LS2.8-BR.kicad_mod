@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -4.95 0)
 		(layer "F.SilkS")
-		(uuid "b3b40175-ec75-4b75-ab53-6f9603e82dff")
+		(uuid "61e6e45d-b4b3-460c-afaf-822e5ddcca11")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
 		(at 0 4.95 0)
 		(layer "F.Fab")
-		(uuid "ba0f3a32-66ca-4fc6-a9ba-22fdc11dc30d")
+		(uuid "05d6c02c-fb51-4ac1-bac1-ae605bfab22f")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ac344a4c-2548-4787-b168-0a7d40c76688")
+		(uuid "2688a87c-a761-441c-b332-493a49175a56")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "416d4313-7ce9-4649-995f-31e3559ee39c")
+		(uuid "b6904ddb-045b-4c79-bdbf-97ae1fd55aef")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -201,7 +201,7 @@
 		(uuid "6d5ad0fc-a2b2-4d67-987d-728b278a49fc")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
+	(model "${OPENDRONE_LIB}/3dmodel/SOT-23-6.step"
 		(offset
 			(xyz 0 0 0)
 		)

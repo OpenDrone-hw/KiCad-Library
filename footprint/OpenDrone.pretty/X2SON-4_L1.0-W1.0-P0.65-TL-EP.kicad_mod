@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -4.32 0)
 		(layer "F.SilkS")
-		(uuid "3b18239a-ee35-4312-b6e8-bf1a4348d5ff")
+		(uuid "ca60f05d-1068-4b8b-a0a4-22c0ecac7f97")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "X2SON-4_L1.0-W1.0-P0.65-TL-EP"
 		(at 0 4.32 0)
 		(layer "F.Fab")
-		(uuid "2a719ee8-0cb6-4056-bccb-c5e0558911eb")
+		(uuid "1151d841-e466-480f-9fb3-b70b43fd3c01")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9f4d3639-3148-44ec-ba3b-2b8453e2452f")
+		(uuid "1a02f2d3-762d-47da-bd22-0817afb8106d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8366d3c2-3c5c-4028-8272-d922222f6168")
+		(uuid "326e56d8-88c7-462e-a91b-a03c2b804606")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -251,7 +251,7 @@
 		(uuid "8144f72d-a2d2-4907-a182-d59ef906af75")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/OnSemi_XDFN4-1EP_1.0x1.0mm_EP0.52x0.52mm.step"
+	(model "${OPENDRONE_LIB}/3dmodel/OnSemi_XDFN4-1EP_1.0x1.0mm_EP0.52x0.52mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

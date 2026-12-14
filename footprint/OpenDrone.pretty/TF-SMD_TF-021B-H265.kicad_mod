@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -5.25 0)
 		(layer "F.SilkS")
-		(uuid "d4934e2f-bde6-4193-93f6-5d5873a6a08e")
+		(uuid "f5734c54-aa26-4bd3-b1e9-a23296126576")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "TF-SMD_TF-021B-H265"
 		(at 0 5.25 0)
 		(layer "F.Fab")
-		(uuid "67a8117c-e876-4e71-8700-4ccb55c27f87")
+		(uuid "b7bfb851-534a-4371-b772-85e58caddf8b")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a19c007a-45ba-4179-8275-bc6ab974c0d3")
+		(uuid "6662cf76-d0a2-434f-ad3d-844a5e7d9df5")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "919ce87a-c8cd-4d47-b77e-0f79421398be")
+		(uuid "a314c63c-380f-416e-b350-b5e35f266a23")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -161,6 +161,17 @@
 		(layer "Cmts.User")
 		(uuid "b6a095ca-9b09-49a0-b640-1602357c7dea")
 	)
+	(fp_rect
+		(start -6.67 -2.96)
+		(end 6.65 3.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "bee52196-4403-495b-868b-c7a9aac00bf8")
+	)
 	(fp_circle
 		(center -5.68 -2.4)
 		(end -5.65 -2.4)
@@ -244,7 +255,7 @@
 		(uuid "b093be1e-2c65-4985-aa76-35d9f999b503")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/lib.3dshapes/TF-SMD_TF-021B-H265.wrl"
+	(model "${OPENDRONE_LIB}/3dmodel/TF-SMD_TF-021B-H265.wrl"
 		(offset
 			(xyz 0.25 -0.85 0)
 		)

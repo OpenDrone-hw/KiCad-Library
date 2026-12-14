@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -4 0)
 		(layer "F.SilkS")
-		(uuid "b23a8a32-9858-4e5c-a0a8-c8d9873fb15c")
+		(uuid "7cae1073-a53f-4456-bc1b-39c841b705ec")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "IND-SMD_L2.0-W1.6_AOTA-B201610S3R3-101-T"
 		(at 0 4 0)
 		(layer "F.Fab")
-		(uuid "33c70ef5-1a3c-4a88-917e-60f1a0581402")
+		(uuid "b58d41c5-77dc-4c8f-8ac1-26f455c06d63")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "524dde2a-9554-403d-b4d4-2e85e9083674")
+		(uuid "4f0d1025-c470-41cc-8ead-877b32cfdad9")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "161dbb31-f783-477a-a65b-8b246d9248ee")
+		(uuid "defb1f6a-2dc9-4609-a943-23abefb0fe00")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -91,6 +91,17 @@
 		(layer "Cmts.User")
 		(uuid "890c041f-e7eb-4ec3-ad43-9340ece4bb1e")
 	)
+	(fp_rect
+		(start -1.75 -1.05)
+		(end 1.75 1.11)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b0cb4311-4e1e-452e-80af-ca4f0f098542")
+	)
 	(fp_circle
 		(center -1 0.8)
 		(end -0.97 0.8)
@@ -126,7 +137,7 @@
 		(uuid "79d6f4e3-2369-4190-911f-20d75b82e3ef")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Murata_DFE201610P.step"
+	(model "${OPENDRONE_LIB}/3dmodel/L_Murata_DFE201610P.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -7,7 +7,7 @@
 		(at 0 -2.2 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "a969d552-c057-421e-834d-d51fc556dd88")
+		(uuid "10656afa-bfe5-4f4d-bf93-7d893568f01a")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 0 2.2 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "67687a33-7f06-44a1-81eb-745e8bb7495e")
+		(uuid "ab17c372-ac0d-416a-8789-4951b65d096b")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "574928ef-f22c-4df3-a2d7-cdabb2390a6b")
+		(uuid "7b77a9f5-9d00-43c1-9199-ef9a2e7e03e3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4a884b51-39c7-4e88-a73c-ae488d10225b")
+		(uuid "912a60b9-3ef0-472e-840f-a80b2ddc7469")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -341,7 +341,7 @@
 		(uuid "88ee3383-8da0-400c-bbba-09b92250b63d")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/UQFN-12-1EP_2x2mm_P0.4mm_EP1.1x1.1mm.step"
+	(model "${OPENDRONE_LIB}/3dmodel/UQFN-12-1EP_2x2mm_P0.4mm_EP1.1x1.1mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

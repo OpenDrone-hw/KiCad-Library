@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -5.5 0)
 		(layer "F.SilkS")
-		(uuid "517825b4-25af-481d-a602-f67a32ec413f")
+		(uuid "186d54bd-523a-435c-b664-c96068ba4f59")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "WQFN-20_L3.0-W3.0-P0.40-BL-EP1.7"
 		(at 0 5.5 0)
 		(layer "F.Fab")
-		(uuid "87da3424-f7be-4173-a715-2618e533b507")
+		(uuid "815bde23-22de-4ede-bc3d-fdc5c35c9807")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "cbfeb839-498f-4d69-af35-80bee05c728a")
+		(uuid "1103eac8-e6e6-42a4-a2bd-5e72c7b8e729")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2711c552-375f-42cb-9962-f6b6017e188b")
+		(uuid "709bb327-a13e-4e9c-84ae-ef5ae546e022")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -58,7 +58,7 @@
 			)
 		)
 	)
-	(attr through_hole)
+	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -1.55 -1.55)

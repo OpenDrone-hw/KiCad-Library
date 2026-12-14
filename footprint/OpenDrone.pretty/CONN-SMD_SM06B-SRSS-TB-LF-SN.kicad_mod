@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -5.94 0)
 		(layer "F.SilkS")
-		(uuid "d0505046-0c31-42c9-9021-f75f63ee9d0a")
+		(uuid "8412db8f-9ab2-47ef-b687-76d80a76c715")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "CONN-SMD_SM06B-SRSS-TB-LF-SN"
 		(at 0 5.94 0)
 		(layer "F.Fab")
-		(uuid "43457f43-dcd7-48b7-9f79-d641816fe395")
+		(uuid "13a82072-d836-4d7c-ac76-957ce38fa5fc")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7a000f86-3865-4ab5-8024-93c5acd936ef")
+		(uuid "3ffa12d4-4afa-45e8-a88a-231434253ce4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4bf066ba-b71f-423c-8f82-6d0f91086db2")
+		(uuid "228f0e57-5ffa-49cc-b365-24636094b24d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -100,6 +100,17 @@
 		)
 		(layer "F.SilkS")
 		(uuid "9498c4ff-51ce-4d93-b361-8ee1a7ee50fa")
+	)
+	(fp_rect
+		(start -4.9 -3.22)
+		(end 4.9 3.34)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e4f7c1e5-5fbc-4f58-af37-ab1e6d2cdb79")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
@@ -169,7 +180,7 @@
 		(uuid "df09c8d7-9a5c-4f1e-9ad9-c6d4365c0439")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal.step"
+	(model "${OPENDRONE_LIB}/3dmodel/JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal.step"
 		(offset
 			(xyz 0 0 0)
 		)

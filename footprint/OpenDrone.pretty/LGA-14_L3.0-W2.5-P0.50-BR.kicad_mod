@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -4.92 0)
 		(layer "F.SilkS")
-		(uuid "db5fd054-fd8e-469a-b1e6-e03770f09fc8")
+		(uuid "961c1f3e-0eb5-47a4-b9c7-1ba893a46028")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "LGA-14_L3.0-W2.5-P0.50-BR"
 		(at 0 4.92 0)
 		(layer "F.Fab")
-		(uuid "ba72aa61-79e2-4445-b0cb-b41e7ea1976c")
+		(uuid "93fd5dd0-260b-42ac-8b24-b158bf60faf0")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4d98b2d8-979d-44b2-ab9a-bb74a59f55fb")
+		(uuid "0c7be578-87be-4299-92c0-7dfbc08eb420")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9e4d0cf4-ba02-4f6f-8b59-923eb3ceaad2")
+		(uuid "66f02b3c-80e6-4d90-b550-bd180f6aee5f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -151,6 +151,17 @@
 		(layer "Cmts.User")
 		(uuid "b43317a9-a682-4255-85a7-0d1340e2e17b")
 	)
+	(fp_rect
+		(start -1.72 -1.47)
+		(end 1.81 1.56)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "89409f05-01bb-44da-84bd-4da23566ecaf")
+	)
 	(fp_circle
 		(center 1.5 1.25)
 		(end 1.53 1.25)
@@ -258,7 +269,7 @@
 		(uuid "26950c39-4eb1-40cf-9a8c-5d6867cc3f7e")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_LGA.3dshapes/Bosch_LGA-14_3x2.5mm_P0.5mm.step"
+	(model "${OPENDRONE_LIB}/3dmodel/Bosch_LGA-14_3x2.5mm_P0.5mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

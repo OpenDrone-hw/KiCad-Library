@@ -9,7 +9,7 @@
 		(at 0 -1.448 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "d0dde9ac-3dd3-4289-8682-7886c3edca86")
+		(uuid "5bd5bc29-aa76-473a-a4a1-2caaf97b99fe")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 	(property "Value" "TestPoint"
 		(at 0 1.55 0)
 		(layer "F.Fab")
-		(uuid "3d5b820b-b806-4b0a-baee-5c304cccc2cc")
+		(uuid "7aa8e0db-dbc0-4c28-8fa1-117a0cd5c8ad")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "39b2b4b8-ec80-4d67-94e2-18fb8f45480c")
+		(uuid "c0cd5c20-a0f4-4e46-a0f7-f764efb904ad")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -46,7 +46,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "15068dec-2c21-4d82-b073-6734752d21fb")
+		(uuid "80a2f491-5ee3-4caa-b84f-f95adf698edf")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -54,7 +54,7 @@
 			)
 		)
 	)
-	(attr exclude_from_pos_files)
+	(attr smd exclude_from_pos_files)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_circle
 		(center 0 0)

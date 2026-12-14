@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -4.78 0)
 		(layer "F.SilkS")
-		(uuid "8157a220-d950-4314-ae5e-ed9d8b86ef31")
+		(uuid "e56c58fb-42f5-4472-b983-0d2148114443")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "CRYSTAL-SMD_4P-L2.5-W2.0-BL-A"
 		(at 0 4.78 0)
 		(layer "F.Fab")
-		(uuid "b7c5a230-bb8d-4de9-a1cb-c3f3a65af760")
+		(uuid "a5f723c6-bccc-4111-8d39-2fac522fb57d")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6bd4caee-339b-43ce-b5a8-65965341da0d")
+		(uuid "a78dcb03-2918-4196-9c31-067eda0360bc")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c421b075-2260-46d8-a413-b79138366e36")
+		(uuid "fe383d55-6e59-439e-a983-b908e4b847c6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -72,6 +72,17 @@
 		(fill no)
 		(layer "Cmts.User")
 		(uuid "f4ec83bb-e18d-43e3-979f-a693e2997835")
+	)
+	(fp_rect
+		(start -1.56 -1.28)
+		(end 1.53 1.31)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "432b6c24-581a-467a-9705-dfd453d4325f")
 	)
 	(fp_circle
 		(center -1.25 1)

@@ -9,7 +9,7 @@
 		(at 0 -4.0762 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "b6743c6f-4aba-4984-924a-4d329160ba02")
+		(uuid "20a56e31-16ed-4dfa-9b60-b247912a7520")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 	(property "Value" "NSG2065Q"
 		(at 0 4.0762 0)
 		(layer "F.Fab")
-		(uuid "6d9fd3c5-dcb7-47db-80f7-df2a1b3b0e5f")
+		(uuid "628717b5-61fe-400b-8713-cecce96ea20b")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d8355e1f-c37b-435f-a529-7029bf6732f9")
+		(uuid "e275b0e2-3a6d-41c3-96f5-7598bd43ef08")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -44,7 +44,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b0428401-b4b2-4022-a48c-16f58bfca278")
+		(uuid "e9353b09-68d1-4d66-adcd-e6817ef8f55e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -99,6 +99,17 @@
 		(fill no)
 		(layer "F.SilkS")
 		(uuid "1ba895a8-5deb-417e-b93e-51fcd263ee78")
+	)
+	(fp_rect
+		(start -2.84 -2.43)
+		(end 2.43 2.44)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "9539fcb5-6503-4d92-8354-d05a9f70d7c1")
 	)
 	(fp_circle
 		(center -2.388113 -1.882906)
@@ -163,6 +174,13 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.2)
 		(uuid "ac713c08-b5aa-4f7b-a9a0-00fc598e0649")
+	)
+	(pad "7" smd roundrect
+		(at -1.249936 1.91 180)
+		(size 0.28 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "4be361b7-1101-46b2-aff0-67aea7fa1c22")
 	)
 	(pad "8" smd roundrect
 		(at -0.750064 1.91 180)
@@ -291,7 +309,7 @@
 		(uuid "345512aa-1aa3-4fdb-96bf-97d6f9d9c7d7")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm.step"
+	(model "${OPENDRONE_LIB}/3dmodel/QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

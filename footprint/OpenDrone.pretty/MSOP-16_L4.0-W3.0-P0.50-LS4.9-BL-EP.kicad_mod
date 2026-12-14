@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -6.104 0)
 		(layer "F.SilkS")
-		(uuid "241b75a2-f527-43f2-bdca-77c3a219886a")
+		(uuid "e57e97e1-fab2-46cd-b9ef-aac9cfd9b61e")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "MSOP-16_L4.0-W3.0-P0.50-LS4.9-BL-EP"
 		(at 0 6.104 0)
 		(layer "F.Fab")
-		(uuid "f96ed8a7-4946-4ba2-99b0-d36f361b1598")
+		(uuid "9c122d1a-ab50-4329-b7a4-13501f0df478")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "cbb51fbf-a715-4fd1-b1e1-636b1a0804a9")
+		(uuid "d2eed99d-3e37-41d7-bb87-3ddcd839e872")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9ca25da4-c1ef-42db-b174-3b31b6521c2a")
+		(uuid "24c4d300-f5a8-4266-9e61-ba5d7f714ff9")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -195,38 +195,6 @@
 			)
 		)
 	)
-	(pad "" thru_hole circle
-		(at -0.5 -0.5)
-		(size 0.61 0.61)
-		(drill 0.3)
-		(layers "*.Cu" "*.Paste" "*.Mask")
-		(remove_unused_layers no)
-		(uuid "ba83f624-00c2-4ed4-b54f-f56a568c288a")
-	)
-	(pad "" thru_hole circle
-		(at -0.5 0.5)
-		(size 0.61 0.61)
-		(drill 0.3)
-		(layers "*.Cu" "*.Paste" "*.Mask")
-		(remove_unused_layers no)
-		(uuid "7b6b3041-8d28-407d-8255-4d60a84a7af6")
-	)
-	(pad "" thru_hole circle
-		(at 0.5 -0.5)
-		(size 0.61 0.61)
-		(drill 0.3)
-		(layers "*.Cu" "*.Paste" "*.Mask")
-		(remove_unused_layers no)
-		(uuid "7b071cfa-09cd-48cf-9583-cde252b5b744")
-	)
-	(pad "" thru_hole circle
-		(at 0.5 0.5)
-		(size 0.61 0.61)
-		(drill 0.3)
-		(layers "*.Cu" "*.Paste" "*.Mask")
-		(remove_unused_layers no)
-		(uuid "a1b78243-6250-4b9b-8790-450eaae36a17")
-	)
 	(pad "1" smd oval
 		(at -1.75 2.1)
 		(size 0.28 1.608)
@@ -323,11 +291,47 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "448cf4de-51a4-4aaf-b71e-23f4acb87629")
 	)
+	(pad "17" thru_hole circle
+		(at -0.5 -0.5)
+		(size 0.61 0.61)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ba83f624-00c2-4ed4-b54f-f56a568c288a")
+	)
+	(pad "17" thru_hole circle
+		(at -0.5 0.5)
+		(size 0.61 0.61)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7b6b3041-8d28-407d-8255-4d60a84a7af6")
+	)
 	(pad "17" smd rect
 		(at 0 0)
 		(size 2.845 1.651)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "6e4c9c27-8d71-4d1f-810d-7f207f361634")
+	)
+	(pad "17" thru_hole circle
+		(at 0.5 -0.5)
+		(size 0.61 0.61)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7b071cfa-09cd-48cf-9583-cde252b5b744")
+	)
+	(pad "17" thru_hole circle
+		(at 0.5 0.5)
+		(size 0.61 0.61)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a1b78243-6250-4b9b-8790-450eaae36a17")
 	)
 	(embedded_fonts no)
 	(model "${OPENDRONE_LIB}/3dmodel/MSOP-16_L4.0-W3.0-H1.1-LS4.9-P0.50.wrl"

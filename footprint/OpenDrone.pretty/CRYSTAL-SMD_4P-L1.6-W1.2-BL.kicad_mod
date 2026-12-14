@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -4.4 0)
 		(layer "F.SilkS")
-		(uuid "524061d0-daaa-4dbd-bd22-6c37f9c00c0a")
+		(uuid "ea0f3910-2ed3-4161-adb1-26892c4fcc91")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "CRYSTAL-SMD_4P-L1.6-W1.2-BL"
 		(at 0 4.4 0)
 		(layer "F.Fab")
-		(uuid "a2fb2221-fadc-4dc5-a839-5e8e19c92d1f")
+		(uuid "8a1cc9e2-9127-4c07-bc5a-40d83767329a")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1839a186-8720-4bcd-976d-9c44034abad5")
+		(uuid "c4d620b6-a043-4ab8-b644-d63fb0a1f7a2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "23a73ce1-4f2f-43f7-98ed-578ef5280ddf")
+		(uuid "6cc37d87-9685-4d82-b00a-9f96a6182e8a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -138,7 +138,7 @@
 		(uuid "1a5a54b1-ba97-49f9-9f71-24bb730de86d")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_WE_IQXC-26-4Pin_1.6x1.2mm.step"
+	(model "${OPENDRONE_LIB}/3dmodel/Crystal_SMD_WE_IQXC-26-4Pin_1.6x1.2mm.step"
 		(offset
 			(xyz 0 0 0)
 		)
