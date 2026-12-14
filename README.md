@@ -12,7 +12,7 @@ parts that have not yet qualified in their local libraries.
 |---|---|
 | `symbol/OpenDrone.kicad_sym` | 54 symbols, one library, nickname `OpenDrone` |
 | `footprint/OpenDrone.pretty/` | 146 footprints |
-| `3dmodel/` | 266 model files (150 STEP, 116 WRL). Footprints reference both formats (101 WRL, 37 STEP). Files under KiCad's own model names are copied unchanged from KiCad 10 (CC-BY-SA 4.0 with KiCad's design exception) |
+| `3dmodel/` | 270 model files (154 STEP, 116 WRL). Footprints reference both formats (101 WRL, 37 STEP). Files under KiCad's own model names are copied unchanged from KiCad 10 (CC-BY-SA 4.0 with KiCad's design exception) |
 | `datasheet/` | Exact component PDFs, deduplicated by document and tracked by `manifest.json` |
 | `PARTS-USED.md` | Every LCSC part used on a manufactured board, and which boards use it |
 | `ALTERNATES.md` | Second sources for the FETs and gate drivers, grouped by land pattern and pinout |
