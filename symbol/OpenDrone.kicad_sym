@@ -7803,7 +7803,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${OPENDRONE_LIB}/datasheet/TXC-OW-Series.pdf"
+		(property "Datasheet" "${OPENDRONE_LIB}/datasheet/YXC-YSO510TP.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7814,7 +7814,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "YXC YSO510TP TCXO, 52 MHz, clipped sine, 2.0 x 1.6 mm; pin 1 not connected"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7973,7 +7973,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${OPENDRONE_LIB}/datasheet/TXC-OW-Series.pdf"
+		(property "Datasheet" "${OPENDRONE_LIB}/datasheet/YXC-YSO510TP.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7984,7 +7984,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "YXC YSO510TP TCXO, 32 MHz, clipped sine, 2.0 x 1.6 mm; pin 1 not connected"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8032,7 +8032,7 @@
 			(pin unspecified line
 				(at -11.43 1.27 0)
 				(length 2.54)
-				(name "GND"
+				(name "DNC"
 					(effects
 						(font
 							(size 1.27 1.27)
