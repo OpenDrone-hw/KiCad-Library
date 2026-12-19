@@ -6,8 +6,6 @@ physical symbol. Board repositories pin it as the submodule
 `hardware/KiCad-Library` under the nickname `OpenDrone`. This is a library,
 not a board: there is no schematic, no ERC and no DRC here.
 
-Incutec team agents: read `~/Incutec/AGENTS.md` (or `$INCUTEC_WORKSPACE/AGENTS.md`) first.
-
 [README.md](README.md) is the human guide. It owns the layout table, the
 usage modes, the path contract and the membership, datasheet and authoring
 rules. Do not restate them; follow them.
