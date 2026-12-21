@@ -20,3 +20,6 @@ __pycache__/
 .claude/
 CLAUDE.md
 dist/
+
+# Local cache of the status-* topics, written by tools/build-parts-index.py
+tools/.status-cache.json

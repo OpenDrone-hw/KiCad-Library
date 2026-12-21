@@ -6,8 +6,6 @@ physical symbol. Board repositories pin it as the submodule
 `hardware/KiCad-Library` under the nickname `OpenDrone`. This is a library,
 not a board: there is no schematic, no ERC and no DRC here.
 
-Incutec team agents: read `~/Incutec/AGENTS.md` (or `$INCUTEC_WORKSPACE/AGENTS.md`) first.
-
 [README.md](README.md) is the human guide. It owns the layout table, the
 usage modes, the path contract and the membership, datasheet and authoring
 rules. Do not restate them; follow them.
@@ -36,7 +34,7 @@ All three run with system `python3` from the repository root and take no
 
 | Command | Effect |
 |---|---|
-| `python3 tools/build-parts-index.py` | Rewrites `PARTS-USED.md` from the `.kicad_sch` files of every board repository checked out next to this one (it scans the parent directory, so it finds nothing from an isolated clone). Board stage comes from the `status-*` GitHub topic through `gh`, cached in `tools/.status-cache.json` for offline runs. |
+| `python3 tools/build-parts-index.py` | Rewrites `PARTS-USED.md` from the `.kicad_sch` files of every board repository checked out next to this one (it scans the parent directory, so it finds nothing from an isolated clone). Board stage comes from the `status-*` GitHub topic through `gh`, cached locally (gitignored) in `tools/.status-cache.json` for offline runs. |
 | `python3 tools/build-parts-index.py --check` | Same, then exits 1 when a symbol is on no manufactured board, a symbol has no `LCSC` property, or a manufactured non-generic part is missing from the catalogue. |
 | `python3 tools/check-datasheets.py` | Verifies that every physical symbol maps to one PDF in the manifest, that each PDF exists, is a PDF, and matches its SHA-256. |
 | `python3 tools/build-pcm.py <version>` | Writes `dist/OpenDrone-KiCad-Library_<version>.zip` (git-ignored) and rewrites `pcm/packages.json` and `pcm/repository.json`. With no argument it uses `1.0.0`. |
