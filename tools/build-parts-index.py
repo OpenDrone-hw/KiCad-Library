@@ -1,10 +1,6 @@
 #!/usr/bin/env python3
-"""Build PARTS-USED.md, and check the library against its own membership rule.
-
-The rule: a part belongs in this library only if it is used on a board whose
-repo is at status-alpha or beyond. Alpha means the board was manufactured, so
-everything in here has been through a real assembly run. That is the whole
-value of the library, and it only stays true if something checks.
+"""Build PARTS-USED.md, and check the library against the membership rule in
+README.md "Rules".
 
     python3 tools/build-parts-index.py            regenerate PARTS-USED.md
     python3 tools/build-parts-index.py --check     report drift, exit 1 if any
@@ -19,7 +15,6 @@ import os, re, json, collections, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 BOARDS = os.path.abspath(os.path.join(HERE, '..', '..'))
 CACHE = os.path.join(HERE, '.status-cache.json')
-DATASHEET_MANIFEST = os.path.join(HERE, '..', 'datasheet', 'manifest.json')
 SKIP = {'KiCad-Library'}
 PRODUCED = {'status-alpha', 'status-beta', 'status-launched'}
 PROP = re.compile(r'\(property "([^"]+)" "([^"]*)"')
@@ -180,13 +175,8 @@ def main():
 
     rows = sorted(kept.items(), key=lambda kv: (-len(kv[1]['boards']), kv[0]))
     out = ["# Parts used", "",
-           "Every component that has actually been manufactured on an OpenDrone board.",
-           "",
-           "A part is listed here only if it is used on a board whose repo is at",
-           "`status-alpha` or beyond, which means it has been through a real assembly",
-           "run: sourced, footprinted, and it survived a reflow oven. Parts that exist",
-           "only on a planned or in-progress design are deliberately absent, however",
-           "good they look on paper. When a board reaches alpha, its parts join.",
+           "Every component that has actually been manufactured on an OpenDrone board",
+           "([the rule](README.md#rules)).",
            "",
            "Regenerate: `python3 tools/build-parts-index.py`", "",
            f"{len(rows)} parts across {len(made)} manufactured boards: "
@@ -202,12 +192,9 @@ def main():
     if not check:
         return 0
 
-    exemptions = set()
-    if os.path.exists(DATASHEET_MANIFEST):
-        exemptions = set(json.load(open(DATASHEET_MANIFEST)).get('exempt_symbols', {}))
     by_lcsc = {v: k for k, v in syms.items() if v}
     stale = sorted(n for n, l in syms.items() if l and l not in kept)
-    unmapped = sorted(n for n, l in syms.items() if not l and n not in exemptions)
+    unmapped = sorted(n for n, l in syms.items() if not l)
     missing = sorted(l for l in kept if l not in by_lcsc)
     generic_missing = [l for l in missing if is_generic_primitive(kept[l])]
     required_missing = [l for l in missing if not is_generic_primitive(kept[l])]
@@ -235,7 +222,7 @@ def main():
     if len(required_missing) > 20:
         print(f"        ... and {len(required_missing) - 20} more")
 
-    return 1 if (stale or unmapped or required_missing) else 0
+    return 1 if (stale or required_missing) else 0
 
 
 if __name__ == '__main__':

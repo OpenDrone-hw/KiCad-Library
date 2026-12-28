@@ -1,12 +1,7 @@
 # Parts used
 
-Every component that has actually been manufactured on an OpenDrone board.
-
-A part is listed here only if it is used on a board whose repo is at
-`status-alpha` or beyond, which means it has been through a real assembly
-run: sourced, footprinted, and it survived a reflow oven. Parts that exist
-only on a planned or in-progress design are deliberately absent, however
-good they look on paper. When a board reaches alpha, its parts join.
+Every component that has actually been manufactured on an OpenDrone board
+([the rule](README.md#rules)).
 
 Regenerate: `python3 tools/build-parts-index.py`
 
