@@ -10,14 +10,13 @@ parts that have not yet qualified in their local libraries.
 
 | Path | Contents |
 |---|---|
-| `symbol/OpenDrone.kicad_sym` | 54 symbols, one library, nickname `OpenDrone` |
-| `footprint/OpenDrone.pretty/` | 146 footprints |
-| `3dmodel/` | 270 model files (154 STEP, 116 WRL). Footprints reference both formats (101 WRL, 37 STEP). Files under KiCad's own model names are copied unchanged from KiCad 10 (CC-BY-SA 4.0 with KiCad's design exception) |
-| `datasheet/` | Exact component PDFs, deduplicated by document and tracked by `manifest.json` |
+| `symbol/OpenDrone.kicad_sym` | The symbols, one library, nickname `OpenDrone` |
+| `footprint/OpenDrone.pretty/` | The footprints |
+| `3dmodel/` | STEP and WRL models. Files under KiCad's own model names are copied unchanged from KiCad 10 (CC-BY-SA 4.0 with KiCad's design exception) |
+| `datasheet/` | Exact component PDFs, each stored once; `manifest.json` lists the symbols and the source of each |
 | `PARTS-USED.md` | Every LCSC part used on a manufactured board, and which boards use it |
 | `ALTERNATES.md` | Second sources for the FETs and gate drivers, grouped by land pattern and pinout |
 | `tools/build-parts-index.py` | Regenerates `PARTS-USED.md`; `--check` audits membership |
-| `tools/check-datasheets.py` | Verifies symbol coverage, paths, PDF signatures and SHA-256 hashes |
 | `tools/check-footprints.py` | Lints footprints and symbol footprint links: model paths and files, attribute against pads, courtyard, `OpenDrone:` references, symbol pins against footprint pads. Needs `sexpdata` |
 | `tools/build-pcm.py` | Builds the KiCad PCM package and repository metadata |
 | `pcm/` | The PCM repository files KiCad reads |
@@ -82,21 +81,20 @@ R/C/L/LED primitives remain in KiCad's standard libraries.
 **Datasheets.** Every custom symbol for an orderable physical component maps to
 one exact PDF in `datasheet/manifest.json`; a family PDF may serve several
 symbols and is stored once. Set its `Datasheet` field to
-`${OPENDRONE_LIB}/datasheet/<file>.pdf`. Virtual/interface symbols require an
-explicit manifest exemption. Generic R/C/L primitives stay in KiCad's standard
+`${OPENDRONE_LIB}/datasheet/<file>.pdf`. Generic R/C/L primitives stay in KiCad's standard
 libraries and do not get custom symbols or datasheet entries here. Product
 repositories do not duplicate these PDFs.
 
 **Check before you trust it.** `python3 tools/build-parts-index.py --check`
 reports every symbol whose part is on no manufactured board, every symbol with
-no LCSC number, every intentionally unpromoted generic primitive, and every
+no LCSC number (`Receiver` is virtual and has none), every intentionally unpromoted generic primitive, and every
 datasheet-bearing manufactured part still missing from the library. Missing
 non-generic parts fail the check. Run it after any change here and after any
 board reaches alpha.
 
 **Authoring.** Edit symbols and footprints in the KiCad editors, or scripted
-via kicad-skip or the pcbnew API; never text-edit `.kicad_sym` or `.kicad_mod`
-files. Footprint references inside symbols use the `OpenDrone:` nickname, the
+after the [board rules](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#board-rules); never
+text-edit `.kicad_sym` or `.kicad_mod` files. Footprint references inside symbols use the `OpenDrone:` nickname, the
 LCSC part number property is named `LCSC`, and 3D model paths follow the
 [path contract](#path-contract-do-not-break). Do not add a symbol for every
 value of a passive: [PARTS-USED.md](PARTS-USED.md) already answers which
@@ -105,7 +103,6 @@ resistors and capacitors we use. Validate before opening a PR:
 ```sh
 kicad-cli sym export svg symbol/OpenDrone.kicad_sym -o /tmp/symcheck
 kicad-cli fp upgrade /tmp/fpcheck   # on a copy of footprint/OpenDrone.pretty
-python3 tools/check-datasheets.py
 python3 tools/check-footprints.py   # pip install sexpdata; exemptions are listed in the script with their reason
 
 # every OpenDrone: footprint ref in the symbol lib resolves to a committed .kicad_mod
@@ -122,26 +119,3 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Licensed under [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt), the same license as the boards. See [LICENSE](LICENSE).
 Third-party PDFs retain their publishers' copyrights and notices.
-
-## Revisions
-
-- **2026-12-12**: PCM package 1.2.0. Package identifier and license pass
-  KiCad's package schema, so the repository can be added again (#25).
-- **2026-09-01**: exact component PDFs moved into the shared catalogue, linked
-  through `OPENDRONE_LIB`, hash-checked by a manifest and included in PCM builds.
-  The alpha-board audit then promoted every remaining datasheet-bearing part:
-  54 symbols now map 53 physical components to 46 deduplicated PDFs, with one
-  virtual exemption. The membership check fails when a future manufactured
-  non-generic part is missing; 71 ordinary R/C/L/LED primitives remain outside
-  the catalogue by design.
-- **2026-08-15**: library nickname and files renamed `Incutec` to `OpenDrone`
-  (`symbol/OpenDrone.kicad_sym`, `footprint/OpenDrone.pretty`). PCM package
-  1.1.0. Board repos now carry the library as a pinned submodule from the
-  template.
-- **2026-08-14**: pruned to the membership rule: 41 symbols, 143 footprints,
-  244 models remain, all on manufactured boards or awaiting an LCSC number.
-  3D paths recontracted from the removed submodule layout to
-  `${OPENDRONE_LIB}`. First PCM package published. `tools/bump-all.sh` <!-- pointer-check: skip -->
-  deleted with the submodule model.
-- **2026-08-04**: library assembled by merging the per-project board libraries: 105 symbols, 195 footprints, full 3D model set. LCSC property unified to `LCSC`, verified FC redraws adopted (`ESP32-C3FH4`, `SX1281IMLTRT`). `tools/bump-all.sh` fixed to commit via pathspec. <!-- pointer-check: skip -->
-- **2026-06-29**: initial `Incutec.kicad_sym` from the OpenRX lineage (21 symbols).

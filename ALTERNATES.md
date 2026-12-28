@@ -9,9 +9,9 @@ Nothing here is fitted. The fitted part is named at the top of each class and
 is the only one that has been through an assembly run. Promoting an alternate
 is a board change: datasheet read, stencil check, bench run, in that order.
 
-Verified means the pinout or the parameter was read out of the manufacturer
-datasheet. Screened means it came from a distributor parametric field and
-nobody has opened the datasheet. Do not order against a screened row.
+"Datasheet read" means the pinout or the parameter comes from the manufacturer
+datasheet. "Datasheet not read" means it comes from a distributor parametric
+field.
 
 **Judge a package by its measured body, not its name.** Every vendor names its
 own eight-lead power package and the names do not map onto each other:
@@ -47,7 +47,7 @@ revision against the reel date code before treating 1089 mJ as the bar.** The
 table below is ranked against Ver-1.1. If Ver-1.0 is what ships, every row
 from TPHR8504PL down improves relative to it.
 
-Verified 2026-08-29. Every row read from the manufacturer datasheet.
+Every row read from the manufacturer datasheet, 2026-08-29.
 
 | Part | Vendor | LCSC | Package, body mm | VDSS | RDS(on) max @10V | Qg @10V | EAS | RthJC |
 |---|---|---|---|---|---|---|---|---|
@@ -164,7 +164,7 @@ but are invisible to DRC.
 
 Fitted: **DOY180N03T**, C49441966, 30 V.
 
-Verified 2026-08-29 (AON7140, APG035N04Q and SP40N03GNJ on 2026-08-27).
+Datasheets read 2026-08-29 (AON7140, APG035N04Q and SP40N03GNJ on 2026-08-27).
 
 | Part | Vendor | LCSC | Package, body mm | VDSS | RDS(on) @10V | Qg @10V | EAS | RthJC |
 |---|---|---|---|---|---|---|---|---|
@@ -260,17 +260,17 @@ non-inverted.
 
 | Part | LCSC | Pinout | Integrated BSD |
 |---|---|---|---|
-| NSG2065Q (fitted) | C41414478 | verified | yes |
-| 6288Q-MNS | C49424413 | verified | yes |
-| HL6288Q | C50331902 | verified | yes |
-| SD6288Q | C44606223 | verified | yes |
-| JSM6288Q | C52196409 | verified | not confirmed |
-| FD6288Q | C328453 | verified | yes |
-| NSG20652Q | C41414479 | screened | screened |
-| G2063Q | C49449773 | screened | screened |
-| HXFD6288QFN24 | C54423134 | screened | screened |
-| SL6288Q | C53085155 | screened | screened |
-| ZH639D0NU | C53184465 | screened | screened |
+| NSG2065Q (fitted) | C41414478 | datasheet read | yes |
+| 6288Q-MNS | C49424413 | datasheet read | yes |
+| HL6288Q | C50331902 | datasheet read | yes |
+| SD6288Q | C44606223 | datasheet read | yes |
+| JSM6288Q | C52196409 | datasheet read | not confirmed |
+| FD6288Q | C328453 | datasheet read | yes |
+| NSG20652Q | C41414479 | datasheet not read | datasheet not read |
+| G2063Q | C49449773 | datasheet not read | datasheet not read |
+| HXFD6288QFN24 | C54423134 | datasheet not read | datasheet not read |
+| SL6288Q | C53085155 | datasheet not read | datasheet not read |
+| ZH639D0NU | C53184465 | datasheet not read | datasheet not read |
 
 6288Q-MNS, HL6288Q and JSM6288Q pinouts were read from the manufacturer
 datasheets. FD6288Q is the original that the family clones.
@@ -316,3 +316,12 @@ The footprint is `IND-SMD_L1.6-W0.8_FTC160865SR47MBCA`, drawn from the
 0.8 mm body; the fitted part is 0.15 mm taller than the footprint's name
 suggests. Check the ESC stack clearance against 0.80 mm, not 0.65 mm.
 No second source at 4.7 uH in this body size has been verified.
+
+## Renamed by the maker
+
+The same part under a new number.
+
+| In our symbols | New number | Source |
+|---|---|---|
+| 2450AT18A100E | 2450AT18A0100001E | [Johanson](https://www.johansontechnology.com/docs/3827/Antenna-2450AT18A0100001E-Rev4.0.pdf) |
+| 2450FM07D0034T | 2450FM07D0034001T | [Johanson](https://www.johansontechnology.com/part/2450FM07D0034001T/) |
