@@ -316,3 +316,12 @@ The footprint is `IND-SMD_L1.6-W0.8_FTC160865SR47MBCA`, drawn from the
 0.8 mm body; the fitted part is 0.15 mm taller than the footprint's name
 suggests. Check the ESC stack clearance against 0.80 mm, not 0.65 mm.
 No second source at 4.7 uH in this body size has been verified.
+
+## Renamed by the maker
+
+The same part under a new number.
+
+| In our symbols | New number | Source |
+|---|---|---|
+| 2450AT18A100E | 2450AT18A0100001E | [Johanson](https://www.johansontechnology.com/docs/3827/Antenna-2450AT18A0100001E-Rev4.0.pdf) |
+| 2450FM07D0034T | 2450FM07D0034001T | [Johanson](https://www.johansontechnology.com/part/2450FM07D0034001T/) |

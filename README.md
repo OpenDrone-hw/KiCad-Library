@@ -87,7 +87,7 @@ repositories do not duplicate these PDFs.
 
 **Check before you trust it.** `python3 tools/build-parts-index.py --check`
 reports every symbol whose part is on no manufactured board, every symbol with
-no LCSC number, every intentionally unpromoted generic primitive, and every
+no LCSC number (`Receiver` is virtual and has none), every intentionally unpromoted generic primitive, and every
 datasheet-bearing manufactured part still missing from the library. Missing
 non-generic parts fail the check. Run it after any change here and after any
 board reaches alpha.
