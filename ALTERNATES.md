@@ -93,9 +93,8 @@ avalanche-rated FET *is* the overvoltage backstop, by design.
 breakdown. A 30 V part is a valid alternate only if the board is re-rated to
 6S. The 40 V floor is what buys 8S in the first place.
 
-**Gate charge is not the binding constraint, and an earlier revision of this
-file said it was.** The fitted part is 126 nC typ, not the ~70 nC previously
-recorded here. The real arithmetic: 24 FETs x 126 nC x 24 kHz = 72.6 mA, so
+**Gate charge is not the binding constraint.** The fitted part is 126 nC typ:
+24 FETs x 126 nC x 24 kHz = 72.6 mA, so
 the board already spends 12.1% of the LMR54406's 0.6 A rail on gate charge and
 works. The worst part in the table, PSMN1R4-40YLD at 143 nC max, is 82.4 mA or
 13.7%. Nothing here loads the rail meaningfully harder than what is fitted.
@@ -228,8 +227,8 @@ BSZ018N04LS6 is the best part in the class on paper.
 is a copper clip package rated to 175 C junction with 1.48 C/W max to the
 mounting base, which is the most direct structural answer to solder joint
 reflow. It has no LCSC part number and needs a completely new footprint: four clip leads on one side plus a drain mounting
-base, not an 8-lead DFN. PSMN1R6-40YLC and PSMN1R8-40YLC were screened and
-dropped earlier for being LFPAK56, which is the 5 x 6 package; LFPAK33 is the
+base, not an 8-lead DFN. PSMN1R6-40YLC and PSMN1R8-40YLC are
+LFPAK56, which is the 5 x 6 package; LFPAK33 is the
 3.3 x 3.3 member of the same family and does belong in this class.
 
 ## Three-phase gate driver, QFN-24 4x4
